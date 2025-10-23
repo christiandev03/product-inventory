@@ -71,7 +71,7 @@ else if ($method == 'POST') {
     if ($stmt->execute()) {
         echo json_encode([
             'success' => true,
-            'message' => 'Product added successfullyyy'
+            'message' => 'Product added successfully'
         ]);
     } else {
         echo json_encode([
